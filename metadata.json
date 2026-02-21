@@ -1,0 +1,5 @@
+{
+  "name": "Hello World App",
+  "description": "A simple Hello World application built with Angular and Tailwind CSS.",
+  "requestFramePermissions": []
+}
